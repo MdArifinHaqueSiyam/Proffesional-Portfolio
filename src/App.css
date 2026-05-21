@@ -1,0 +1,6 @@
+/* App wide styles. Most global setup is configured in index.css */
+.app-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
